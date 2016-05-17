@@ -1,4 +1,3 @@
-Welcome to the Champions-Party wiki!
+# **Champions Party**
 
-- Requisitos:
-1. 
+* Development 
